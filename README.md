@@ -31,7 +31,7 @@ Of course huge shoutout to the whole community for making things possible!! Thre
 - [The Adam | Blender techniques](https://www.youtube.com/watch?v=gw885XAKYiI)
 - [sketching in blender | Blender techniques](https://youtu.be/JSuWu4EXVZw)
 - [PolyHaven | Blender HDRI & Textures/PBR materials](https://polyhaven.com/)
-- [BlenderKit | Textures/PBR materials](https://www.blenderkit.com/get-blenderkit/)
+- [BlenderKit | Textures/PBR materials](https://www.blendkit.com/get-blenderkit/)
 - [ambientCG | Textures/PBR materials](http://ambientcg.com/)
 - [Fire Shader](https://codesandbox.io/p/sandbox/3878x)
 - [Background music](https://www.epidemicsound.com/track/an7vU7AM16/)
